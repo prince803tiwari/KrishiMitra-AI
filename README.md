@@ -3,7 +3,7 @@
 **KrishiMitra AI** is a full-stack, production-ready AI multi-agent platform designed to support farmers under the "Agents for Good" track. The system features a modern agriculture-themed dashboard, specialized agents, local Model Context Protocol (MCP) servers, voice assistant capabilities, and a high-priority "Farmer Emergency Mode" (supporting Hindi image/text queries).
 
 ---
-!
+
 ## 🌟 Key Features
 
 1.  **Dashboard**: A centralized overview of crop stats, active weather warnings, recent scans, and live agent activity metrics.
